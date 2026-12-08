@@ -708,6 +708,7 @@ MIT License - Feel free to use for learning!
 | ------- | ------- |
 | [0001-two-sum](https://github.com/adii0018/DSA/tree/main/0001-two-sum/) | Easy |
 | [0004-median-of-two-sorted-arrays](https://github.com/adii0018/DSA/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0027-remove-element](https://github.com/adii0018/DSA/tree/main/0027-remove-element/) | Easy |
 | [0036-valid-sudoku](https://github.com/adii0018/DSA/tree/main/0036-valid-sudoku/) | Medium |
 | [0049-group-anagrams](https://github.com/adii0018/DSA/tree/main/0049-group-anagrams/) | Medium |
 | [0217-contains-duplicate](https://github.com/adii0018/DSA/tree/main/0217-contains-duplicate/) | Easy |
@@ -774,4 +775,8 @@ MIT License - Feel free to use for learning!
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/adii0018/DSA/tree/main/0009-palindrome-number/) | Easy |
 | [0013-roman-to-integer](https://github.com/adii0018/DSA/tree/main/0013-roman-to-integer/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0027-remove-element](https://github.com/adii0018/DSA/tree/main/0027-remove-element/) | Easy |
 <!---LeetCode Topics End-->
