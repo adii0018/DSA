@@ -708,6 +708,7 @@ MIT License - Feel free to use for learning!
 | ------- | ------- |
 | [0001-two-sum](https://github.com/adii0018/DSA/tree/main/0001-two-sum/) | Easy |
 | [0004-median-of-two-sorted-arrays](https://github.com/adii0018/DSA/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0011-container-with-most-water](https://github.com/adii0018/DSA/tree/main/0011-container-with-most-water/) | Medium |
 | [0027-remove-element](https://github.com/adii0018/DSA/tree/main/0027-remove-element/) | Easy |
 | [0036-valid-sudoku](https://github.com/adii0018/DSA/tree/main/0036-valid-sudoku/) | Medium |
 | [0049-group-anagrams](https://github.com/adii0018/DSA/tree/main/0049-group-anagrams/) | Medium |
@@ -787,6 +788,7 @@ MIT License - Feel free to use for learning!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/adii0018/DSA/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [0011-container-with-most-water](https://github.com/adii0018/DSA/tree/main/0011-container-with-most-water/) | Medium |
 | [0027-remove-element](https://github.com/adii0018/DSA/tree/main/0027-remove-element/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -810,4 +812,8 @@ MIT License - Feel free to use for learning!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/adii0018/DSA/tree/main/0005-longest-palindromic-substring/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0011-container-with-most-water](https://github.com/adii0018/DSA/tree/main/0011-container-with-most-water/) | Medium |
 <!---LeetCode Topics End-->
