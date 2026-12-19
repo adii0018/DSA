@@ -715,6 +715,7 @@ MIT License - Feel free to use for learning!
 | [0217-contains-duplicate](https://github.com/adii0018/DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/adii0018/DSA/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/adii0018/DSA/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/adii0018/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -744,6 +745,7 @@ MIT License - Feel free to use for learning!
 | [0013-roman-to-integer](https://github.com/adii0018/DSA/tree/main/0013-roman-to-integer/) | Easy |
 | [0049-group-anagrams](https://github.com/adii0018/DSA/tree/main/0049-group-anagrams/) | Medium |
 | [0242-valid-anagram](https://github.com/adii0018/DSA/tree/main/0242-valid-anagram/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/adii0018/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -790,6 +792,7 @@ MIT License - Feel free to use for learning!
 | [0005-longest-palindromic-substring](https://github.com/adii0018/DSA/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0011-container-with-most-water](https://github.com/adii0018/DSA/tree/main/0011-container-with-most-water/) | Medium |
 | [0027-remove-element](https://github.com/adii0018/DSA/tree/main/0027-remove-element/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/adii0018/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
