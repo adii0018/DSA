@@ -747,6 +747,7 @@ MIT License - Feel free to use for learning!
 | [0049-group-anagrams](https://github.com/adii0018/DSA/tree/main/0049-group-anagrams/) | Medium |
 | [0242-valid-anagram](https://github.com/adii0018/DSA/tree/main/0242-valid-anagram/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/adii0018/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/adii0018/DSA/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -812,6 +813,7 @@ MIT License - Feel free to use for learning!
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/adii0018/DSA/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0010-regular-expression-matching](https://github.com/adii0018/DSA/tree/main/0010-regular-expression-matching/) | Hard |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/adii0018/DSA/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
