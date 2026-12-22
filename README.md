@@ -728,6 +728,7 @@ MIT License - Feel free to use for learning!
 | [0217-contains-duplicate](https://github.com/adii0018/DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/adii0018/DSA/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/adii0018/DSA/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adii0018/DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -735,6 +736,7 @@ MIT License - Feel free to use for learning!
 | [0217-contains-duplicate](https://github.com/adii0018/DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/adii0018/DSA/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/adii0018/DSA/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adii0018/DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -748,6 +750,7 @@ MIT License - Feel free to use for learning!
 | [0242-valid-anagram](https://github.com/adii0018/DSA/tree/main/0242-valid-anagram/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/adii0018/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/adii0018/DSA/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adii0018/DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -765,6 +768,7 @@ MIT License - Feel free to use for learning!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/adii0018/DSA/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adii0018/DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -822,6 +826,7 @@ MIT License - Feel free to use for learning!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/adii0018/DSA/tree/main/0011-container-with-most-water/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adii0018/DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
