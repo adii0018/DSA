@@ -756,6 +756,7 @@ MIT License - Feel free to use for learning!
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/adii0018/DSA/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2262-total-appeal-of-a-string](https://github.com/adii0018/DSA/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adii0018/DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3894-traffic-signal-color](https://github.com/adii0018/DSA/tree/main/3894-traffic-signal-color/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -799,6 +800,7 @@ MIT License - Feel free to use for learning!
 | [0013-roman-to-integer](https://github.com/adii0018/DSA/tree/main/0013-roman-to-integer/) | Easy |
 | [0319-bulb-switcher](https://github.com/adii0018/DSA/tree/main/0319-bulb-switcher/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/adii0018/DSA/tree/main/0672-bulb-switcher-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/adii0018/DSA/tree/main/3894-traffic-signal-color/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -863,4 +865,5 @@ MIT License - Feel free to use for learning!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3842-toggle-light-bulbs](https://github.com/adii0018/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/adii0018/DSA/tree/main/3894-traffic-signal-color/) | Easy |
 <!---LeetCode Topics End-->
