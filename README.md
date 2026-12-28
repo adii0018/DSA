@@ -718,6 +718,7 @@ MIT License - Feel free to use for learning!
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/adii0018/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/adii0018/DSA/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/adii0018/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/adii0018/DSA/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -783,6 +784,7 @@ MIT License - Feel free to use for learning!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/adii0018/DSA/tree/main/0238-product-of-array-except-self/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/adii0018/DSA/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
