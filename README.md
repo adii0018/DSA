@@ -868,4 +868,8 @@ MIT License - Feel free to use for learning!
 | ------- | ------- |
 | [3842-toggle-light-bulbs](https://github.com/adii0018/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3894-traffic-signal-color](https://github.com/adii0018/DSA/tree/main/3894-traffic-signal-color/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/adii0018/DSA/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
