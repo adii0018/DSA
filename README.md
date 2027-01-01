@@ -793,6 +793,7 @@ MIT License - Feel free to use for learning!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/adii0018/DSA/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0278-first-bad-version](https://github.com/adii0018/DSA/tree/main/0278-first-bad-version/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -872,4 +873,8 @@ MIT License - Feel free to use for learning!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1791-find-center-of-star-graph](https://github.com/adii0018/DSA/tree/main/1791-find-center-of-star-graph/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/adii0018/DSA/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
