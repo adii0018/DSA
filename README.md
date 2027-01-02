@@ -730,6 +730,7 @@ MIT License - Feel free to use for learning!
 | [0217-contains-duplicate](https://github.com/adii0018/DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/adii0018/DSA/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/adii0018/DSA/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/adii0018/DSA/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/adii0018/DSA/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adii0018/DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/adii0018/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -753,6 +754,7 @@ MIT License - Feel free to use for learning!
 | [0013-roman-to-integer](https://github.com/adii0018/DSA/tree/main/0013-roman-to-integer/) | Easy |
 | [0049-group-anagrams](https://github.com/adii0018/DSA/tree/main/0049-group-anagrams/) | Medium |
 | [0242-valid-anagram](https://github.com/adii0018/DSA/tree/main/0242-valid-anagram/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/adii0018/DSA/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/adii0018/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/adii0018/DSA/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2262-total-appeal-of-a-string](https://github.com/adii0018/DSA/tree/main/2262-total-appeal-of-a-string/) | Hard |
